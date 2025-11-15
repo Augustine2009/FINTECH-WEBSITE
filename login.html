@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Registration & Login</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" />
+    <link rel="stylesheet" href="css/login.css">
+</head>
+
+<body>
+    <!-- Registration Form -->
+      <form action="" id="login-form">
+        <div class="company-info">
+            <img src="assets/Images/Annotation__1_-removebg-preview.png" alt="">
+            <h2>Finlytics</h2>
+        </div>
+        <label for="Full Name">
+            <h4>Full Name</h4>
+            <input type="text" id="2ndname">
+        </label>
+
+        <label for="Email">
+            <h4>Email</h4>
+            <input type="email" id="2ndemail">
+        </label>
+
+        <label for="Password">
+            <h4>Password</h4>
+            <input type="password" id="2ndpassword">
+        </label>
+
+        <p id="info2"></p>
+
+        <button id="loginbutton">Login</button>
+
+        <p style="margin-top: 10px;">Don't have an account <span id="create"> Create an account</span></p>
+
+     </form>
+    
+     <form id="registration-form" style="display: none;">
+
+        <div class="company-info">
+            <img src="assets/Images/Annotation__1_-removebg-preview.png" alt="">
+            <h2>Finlytics</h2>
+        </div>
+
+        <label for="Full Name">
+            <h4>Full Name</h4>
+            <input type="text" id="name">
+        </label>
+        <p id="namecheck" style="color: red"></p>
+
+        <label for="Email">
+            <h4>Email</h4>
+            <input type="email" id="email">
+        </label>
+        <p id="emailchecker" style="color: red"></p>
+
+        <label for="Password">
+            <h4>Password</h4>
+            <input type="password" id="password">
+        </label>
+        <p id="checkpassword" style="color: red"></p>
+
+        <label for="Confirm Passowrd">
+            <h4>Confirm Password</h4>
+            <input type="text" id="conpassword">
+        </label>
+        <p id="checkpasswordagain" style="color: red"></p>
+
+        <label for="Phone Number">
+            <h4>Phone Number</h4>
+            <input type="number" id="phonenumber">
+        </label>
+        <p id="phonenumberchecker" style="color: red"></p>
+
+
+        <label for="Gender">
+            <h4 style="margin-bottom: -12px;">Gender </h4>
+            <select name="Gender" id="gender">
+                <option value="Select">Select</option>
+                <option value="Male">Male</option>
+                <option value="Female">Female</option>
+                <option value="Other">Other</option>
+            </select>
+        </label>
+        <p id="genderchecker"></p>
+
+
+        <label for="Country">
+            <h4>Country</h4>
+            <input type="text" id="country">
+        </label>
+        <p id="checkcountry" style="color: red"></p>
+
+        <button id="register">Register</button>
+        <div id="info" style="color: green"></div>
+
+    <p id="registration-info"></p>
+
+    </form>
+
+
+    <script src="js/login.js"></script>
+</body>
+
+</html>

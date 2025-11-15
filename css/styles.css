@@ -1,0 +1,124 @@
+:root {
+    /* Brand Colors */
+    --color-primary: #00BFA6;
+    --color-primary-light: #1ee6d6;
+    --color-primary-dark: #008c7A;
+
+    /*Neutrals*/
+
+    --color-bg-dark: #0a2540;
+    --color-bg-light: #f8fafc;
+    --color-surface-dark: #15263d;
+    --color-surface-light: #ffffff;
+    --color-border: #d9e2ec;
+
+    /*Text*/
+
+    --color-text-dark: #1b1f24;
+    --color-text-light: #f5f7fa;
+    --color-text-muted: #9ba9bb;
+
+    /*Feeback Colors*/
+
+    --color-success: #4caf50;
+    --color-warning: #ffb74d;
+    --color-error: #e57373;
+
+    /*Special Effects*/
+
+    --color-glow: rgba(0,191, 166, 0.3);
+    --color-shadow: rgba(10, 37, 64, 0.4)
+}
+
+body, html {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* Index Styling */
+
+header {
+    background: var(--color-bg-dark);
+    position: fixed;
+    width: 100%;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+}
+
+.company-description {
+    display: flex;
+}
+
+.company-description img {
+    width: 120px;
+    height: 110px;
+}
+
+.company-description h2 {
+    margin-top: 38px;
+    color: var(--color-primary);
+}
+
+.nav-list {
+    display: flex;
+    gap: 20px;
+    padding: 30px;
+}
+
+.nav-item {
+    color: var(--color-text-light);
+    transition: 0.3s;
+}
+
+.nav-item:hover {
+    color: var(--color-primary-light);
+}
+
+.nav-item:active {
+    color: var(--color-primary);
+}
+
+.user-controls {
+    display: flex;
+    gap: 20px;
+    color: var(--color-text-light);
+}
+
+/* Logout Dashboard */
+
+#logout-board {
+    background: var(--color-surface-dark);
+    color: var(--color-text-light);
+    display: flex;
+    flex-direction: column;
+    width: 320px;
+    padding: 20px;
+    border-radius: 20px;
+    justify-self: center;
+    align-self: center;
+
+}
+
+.buttons {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    width: 100%;
+}
+
+.buttons button {
+    width: 100%;
+    height: 30px;
+}
